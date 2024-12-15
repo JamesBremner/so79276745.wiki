@@ -19,7 +19,7 @@ The quadrant concept gives us 4 containers to pack. Each container is a right an
 
 Blocks of unused space are used to keep track of where the next box might best be fitted.  There are several algorithms that can be used for identifying the best space for a particular block, the choice made according the details of what exactly the user is optimizing for ( minimal gaps between blocks, or minimal average distance from central point, or performance, or ... ).  
 
-When a suitable space is found it will in general be larger than the box being packed, so the space is split into 2 new, smaller spaces.
+When a suitable space is found it will in general be larger than the box being packed, so the space is split into 2 new, smaller blocks of unused space.  Because the boxes are packed in order of decreasing size, later boxes can usually be fitted into the small gaps left between the earlier, larger packed boxes.
 
 ![image](https://github.com/user-attachments/assets/38201ffc-b1a8-46d6-b2e5-92987d4715c8)
 
