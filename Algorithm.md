@@ -1,6 +1,6 @@
 This uses standard bin packing techniques.  Here there is no container or containers of regular dimensions into which the boxes are packed.  Instead boxes are to be arranged as tightly and neatly as possible around a central point.
 
-One way I like to think of this is that it simulates crystal growth from a saturated solution. The boxes are molecules floating around in the solution.  Occasionally a box finds the perfect spot on the growing crystal where it fits perfectly.  Out of random Brownian motion, large scale order emerges, building a beautiful crystal.
+One way I like to think of this is that it simulates crystal growth from a saturated solution. The boxes are molecules floating around in the solution.  Occasionally a box finds the perfect spot on the growing crystal where it fits perfectly.  Out of random Brownian motion, large scale order emerges, building a beautiful crystal. ( As a child, playing with a chemistry set, I would spend days watching crystals grow and perfecting the technique for producing the largest, most flawless crystals. )
 
  The 2D space around the central point is divided into 4 quadrants
  
@@ -22,6 +22,10 @@ Blocks of unused space are used to keep track of where the next box might best b
 When a suitable space is found it will in general be larger than the box being packed, so the space is split into 2 new, smaller spaces.
 
 ![image](https://github.com/user-attachments/assets/38201ffc-b1a8-46d6-b2e5-92987d4715c8)
+
+Here is a typical result from this algorithm
+
+![image](https://github.com/user-attachments/assets/926e7808-bbc3-4b26-85f3-1f22ad02ff40)
 
 
 
